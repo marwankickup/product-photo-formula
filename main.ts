@@ -8,8 +8,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY = [
-  "FORMULA: Product photo of [product] on [surface] with [background], [angle], [lens] lens, [lighting], [style]. Avoid: [negatives].",
-  "EXAMPLE: Product photo of a skincare bottle on a table with white background, front angle, 50mm lens, bright lighting, clean style. Avoid: blur.",
+  "FORMULA: Studio e-commerce photo of [product + material/color] on [surface] against [seamless background], [angle: 3/4 hero/straight-on/top-down], [lens]mm, [aperture: f/8 deep-focus/f/2.8 soft bokeh], [light: direction+quality], [shadow/reflection], [props: none/one accent], [composition: centered/rule-of-thirds], [style/mood], crisp label, true color, 1:1. Avoid: [hands, clutter, warped text, glare].",
+  "EXAMPLE: Studio e-commerce photo of an amber glass skincare dropper bottle, white label, on wet stone against seamless warm beige, 3/4 hero angle, 85mm, f/8 deep-focus, soft window light camera-left, soft shadow/reflection, water droplets, centered with negative space, calm spa minimalism, crisp label, true color, 1:1. Avoid: hands, clutter, warped text, glare.",
 ].join("\n");
 
 // The gate accepts UTF-8 text of 1-780 characters, not only whitespace;
